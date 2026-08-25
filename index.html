@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HagioLens — Privacy Policy</title>
+<style>
+  :root {
+    --ink: #2a1d18;
+    --muted: #6b5a52;
+    --bg: #fbf8f5;
+    --accent: #9a7418;
+    --rule: #e4dcd2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 {
+    font-size: clamp(28px, 5vw, 36px);
+    margin: 0 0 4px;
+    color: var(--accent);
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0 0 40px;
+  }
+  .lang-toggle {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+  .lang-toggle button {
+    font-family: inherit;
+    font-size: 14px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  section { display: none; }
+  section.active { display: block; }
+  h2 {
+    font-size: 19px;
+    margin: 36px 0 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+  p, li { font-size: 16px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  section a { color: var(--accent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>HagioLens</h1>
+  <p class="subtitle" id="subtitle">Informativa sulla Privacy — Ultimo aggiornamento: 25 agosto 2026</p>
+
+  <div class="lang-toggle">
+    <button id="btn-it" class="active" onclick="setLang('it')">Italiano</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <section id="it" class="active">
+    <p>HagioLens ("l'app", "noi") è un'applicazione che identifica santi cristiani a partire da una fotografia, usando l'intelligenza artificiale. Questa informativa spiega quali dati raccogliamo, perché, e come puoi controllarli.</p>
+
+    <h2>Dati che raccogliamo</h2>
+    <ul>
+      <li><strong>Account (facoltativo):</strong> se scegli di registrarti, raccogliamo l'indirizzo email e, se lo imposti, un nome visualizzato. Puoi registrarti con email e password oppure con il tuo account Google. Non è necessario avere un account per usare la fotocamera e identificare un santo.</li>
+      <li><strong>Fotografie:</strong> quando scansioni un'immagine, la foto viene inviata al servizio di intelligenza artificiale di Google (Gemini) per l'analisi. Non conserviamo la foto sui nostri server dopo l'analisi — resta solo in memoria sul tuo dispositivo per la durata della sessione. <strong>Eccezione:</strong> se scegli di segnalare un'identificazione errata, la foto associata a quella segnalazione viene caricata e conservata in modo da poter rivedere il problema.</li>
+      <li><strong>Cronologia delle identificazioni:</strong> nome del santo, punteggio di confidenza, simboli riconosciuti e altri dati testuali del risultato vengono salvati sul tuo dispositivo. Se hai un account, questi dati vengono sincronizzati anche sui nostri server per permetterti di ritrovarli su altri dispositivi.</li>
+      <li><strong>Segnalazioni di errore:</strong> se segnali un problema, raccogliamo il risultato dell'identificazione, una tua eventuale nota testuale, ed eventualmente la foto — anche se non hai un account.</li>
+    </ul>
+
+    <h2>Come usiamo i tuoi dati</h2>
+    <p>Usiamo i dati raccolti esclusivamente per far funzionare l'app: identificare i santi nelle tue foto, mantenere la tua cronologia e i tuoi preferiti, e rivedere le segnalazioni di errore per migliorare l'accuratezza dell'identificazione. Non vendiamo i tuoi dati, e non li usiamo per pubblicità.</p>
+
+    <h2>Con chi condividiamo i dati</h2>
+    <ul>
+      <li><strong>Google (Gemini API):</strong> le foto che scansioni vengono inviate a Google per l'analisi tramite intelligenza artificiale. L'uso che Google fa di questi dati è regolato dalla <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">informativa privacy di Google</a>.</li>
+      <li><strong>Supabase:</strong> il fornitore che ospita il nostro database e l'autenticazione. Supabase conserva i dati per nostro conto, secondo la propria <a href="https://supabase.com/privacy" target="_blank" rel="noopener">informativa privacy</a>.</li>
+    </ul>
+    <p>Non condividiamo i tuoi dati con nessun altro soggetto terzo.</p>
+
+    <h2>Conservazione dei dati</h2>
+    <p>I dati del tuo account e la cronologia sincronizzata restano sui nostri server finché mantieni un account attivo. Le foto delle segnalazioni di errore vengono conservate in uno spazio di archiviazione privato, accessibile solo a noi, per il tempo necessario a rivedere la segnalazione.</p>
+
+    <h2>I tuoi diritti</h2>
+    <p>Puoi richiedere in qualsiasi momento l'accesso ai tuoi dati o la loro cancellazione, scrivendo a <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a>. Elaboreremo la richiesta entro un tempo ragionevole.</p>
+
+    <h2>Sicurezza</h2>
+    <p>I dati vengono trasmessi in modo cifrato (HTTPS/TLS). L'accesso al database è protetto da regole che permettono a ciascun utente di vedere e modificare solo i propri dati.</p>
+
+    <h2>Minori</h2>
+    <p>HagioLens non è rivolta a bambini sotto i 13 anni e non raccogliamo consapevolmente dati da minori di quell'età.</p>
+
+    <h2>Modifiche a questa informativa</h2>
+    <p>Potremmo aggiornare periodicamente questa informativa. La data di "ultimo aggiornamento" in cima alla pagina riflette la versione più recente.</p>
+
+    <h2>Contatti</h2>
+    <p>Per qualunque domanda su questa informativa o sui tuoi dati, scrivi a <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a>.</p>
+  </section>
+
+  <section id="en">
+    <p>HagioLens ("the app", "we") is an application that identifies Christian saints from a photograph using artificial intelligence. This policy explains what data we collect, why, and how you can control it.</p>
+
+    <h2>Data we collect</h2>
+    <ul>
+      <li><strong>Account (optional):</strong> if you choose to sign up, we collect your email address and, if you set one, a display name. You can sign up with email and password or with your Google account. You don't need an account to use the camera and identify a saint.</li>
+      <li><strong>Photos:</strong> when you scan an image, the photo is sent to Google's Gemini AI service for analysis. We do not store the photo on our servers after analysis — it stays only in memory on your device for the duration of the session. <strong>Exception:</strong> if you choose to report an incorrect identification, the photo attached to that report is uploaded and stored so we can review the issue.</li>
+      <li><strong>Identification history:</strong> the saint's name, confidence score, recognized symbols, and other text data from the result are saved on your device. If you have an account, this data is also synced to our servers so you can find it on other devices.</li>
+      <li><strong>Error reports:</strong> if you report a problem, we collect the identification result, any note you write, and possibly the photo — even if you don't have an account.</li>
+    </ul>
+
+    <h2>How we use your data</h2>
+    <p>We use the data we collect solely to make the app work: identifying saints in your photos, maintaining your history and favorites, and reviewing error reports to improve identification accuracy. We do not sell your data, and we do not use it for advertising.</p>
+
+    <h2>Who we share data with</h2>
+    <ul>
+      <li><strong>Google (Gemini API):</strong> the photos you scan are sent to Google for AI analysis. Google's use of this data is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</li>
+      <li><strong>Supabase:</strong> our database and authentication provider. Supabase stores data on our behalf, per its own <a href="https://supabase.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</li>
+    </ul>
+    <p>We do not share your data with anyone else.</p>
+
+    <h2>Data retention</h2>
+    <p>Your account data and synced history remain on our servers as long as you keep an active account. Photos attached to error reports are kept in private storage, accessible only to us, for as long as needed to review the report.</p>
+
+    <h2>Your rights</h2>
+    <p>You can request access to your data or its deletion at any time by writing to <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a>. We will process your request within a reasonable time.</p>
+
+    <h2>Security</h2>
+    <p>Data is transmitted encrypted (HTTPS/TLS). Database access is protected by rules that let each user see and modify only their own data.</p>
+
+    <h2>Children</h2>
+    <p>HagioLens is not directed at children under 13, and we do not knowingly collect data from anyone under that age.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. The "last updated" date at the top of the page reflects the most recent version.</p>
+
+    <h2>Contact</h2>
+    <p>For any question about this policy or your data, write to <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a>.</p>
+  </section>
+
+  <footer>HagioLens</footer>
+</div>
+<script>
+  function setLang(lang) {
+    document.getElementById('it').classList.toggle('active', lang === 'it');
+    document.getElementById('en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('subtitle').textContent = lang === 'it'
+      ? 'Informativa sulla Privacy — Ultimo aggiornamento: 25 agosto 2026'
+      : 'Privacy Policy — Last updated: August 25, 2026';
+    document.documentElement.lang = lang;
+  }
+</script>
+</body>
+</html>
