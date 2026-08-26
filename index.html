@@ -79,7 +79,7 @@
 <body>
 <div class="page">
   <h1>HagioLens</h1>
-  <p class="subtitle" id="subtitle">Informativa sulla Privacy — Ultimo aggiornamento: 25 agosto 2026</p>
+  <p class="subtitle" id="subtitle">Informativa sulla Privacy — Ultimo aggiornamento: 26 agosto 2026</p>
 
   <div class="lang-toggle">
     <button id="btn-it" class="active" onclick="setLang('it')">Italiano</button>
@@ -111,7 +111,16 @@
     <p>I dati del tuo account e la cronologia sincronizzata restano sui nostri server finché mantieni un account attivo. Le foto delle segnalazioni di errore vengono conservate in uno spazio di archiviazione privato, accessibile solo a noi, per il tempo necessario a rivedere la segnalazione.</p>
 
     <h2>I tuoi diritti</h2>
-    <p>Puoi richiedere in qualsiasi momento l'accesso ai tuoi dati o la loro cancellazione, scrivendo a <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a>. Elaboreremo la richiesta entro un tempo ragionevole.</p>
+    <p>Puoi richiedere in qualsiasi momento l'accesso ai tuoi dati o la loro cancellazione. Elaboreremo la richiesta entro un tempo ragionevole.</p>
+
+    <h2>Cancellazione dell'account</h2>
+    <p>Puoi cancellare il tuo account in due modi:</p>
+    <ul>
+      <li><strong>Dall'app:</strong> Profilo → "Elimina account". La cancellazione è immediata.</li>
+      <li><strong>Via email:</strong> scrivi a <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a> dall'indirizzo email del tuo account, indicando che vuoi cancellare il tuo account. Elaboreremo la richiesta entro un tempo ragionevole, in genere pochi giorni.</li>
+    </ul>
+    <p>In entrambi i casi, cancelliamo definitivamente il tuo account e tutti i dati sincronizzati sui nostri server (cronologia delle identificazioni, preferiti). La cronologia già salvata localmente sul tuo dispositivo non viene toccata dalla cancellazione dell'account — resta lì, come se non avessi mai avuto un account.</p>
+    <p><strong>Cosa conserviamo comunque:</strong> se in passato hai inviato una segnalazione di identificazione errata (vedi "Dati che raccogliamo" sopra), quella segnalazione resta nei nostri sistemi per la revisione di qualità, ma non più collegata al tuo account — l'associazione con la tua identità viene rimossa insieme all'account.</p>
 
     <h2>Sicurezza</h2>
     <p>I dati vengono trasmessi in modo cifrato (HTTPS/TLS). L'accesso al database è protetto da regole che permettono a ciascun utente di vedere e modificare solo i propri dati.</p>
@@ -151,7 +160,16 @@
     <p>Your account data and synced history remain on our servers as long as you keep an active account. Photos attached to error reports are kept in private storage, accessible only to us, for as long as needed to review the report.</p>
 
     <h2>Your rights</h2>
-    <p>You can request access to your data or its deletion at any time by writing to <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a>. We will process your request within a reasonable time.</p>
+    <p>You can request access to your data or its deletion at any time. We will process your request within a reasonable time.</p>
+
+    <h2>Account deletion</h2>
+    <p>You can delete your account in two ways:</p>
+    <ul>
+      <li><strong>From the app:</strong> Profile → "Delete account". Deletion is immediate.</li>
+      <li><strong>By email:</strong> write to <a href="mailto:hagiolens.app@gmail.com">hagiolens.app@gmail.com</a> from your account's email address, stating that you want to delete your account. We will process the request within a reasonable time, typically a few days.</li>
+    </ul>
+    <p>Either way, we permanently delete your account and all data synced to our servers (identification history, favorites). History already saved locally on your device is not affected by account deletion — it stays there, as if you'd never had an account.</p>
+    <p><strong>What we still keep:</strong> if you previously submitted an incorrect-identification report (see "Data we collect" above), that report remains in our systems for quality review, but is no longer linked to your account — the association with your identity is removed along with the account.</p>
 
     <h2>Security</h2>
     <p>Data is transmitted encrypted (HTTPS/TLS). Database access is protected by rules that let each user see and modify only their own data.</p>
@@ -175,8 +193,8 @@
     document.getElementById('btn-it').classList.toggle('active', lang === 'it');
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
     document.getElementById('subtitle').textContent = lang === 'it'
-      ? 'Informativa sulla Privacy — Ultimo aggiornamento: 25 agosto 2026'
-      : 'Privacy Policy — Last updated: August 25, 2026';
+      ? 'Informativa sulla Privacy — Ultimo aggiornamento: 26 agosto 2026'
+      : 'Privacy Policy — Last updated: August 26, 2026';
     document.documentElement.lang = lang;
   }
 </script>
